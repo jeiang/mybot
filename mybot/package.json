@@ -9,7 +9,7 @@
   "dependencies": {
     "bad-words": "^1.6.1",
     "cheerio": "^1.0.0-rc.2",
-    "discord.js": "^11.3.2",
+    "discord.js": "^11.6.4",
     "fetch-cheerio-object": "^1.2.0",
     "htmlparser2": "^3.9.2",
     "query-string": "^6.1.0",
